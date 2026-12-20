@@ -105,4 +105,4 @@ Password: .env 中的 POSTGRES_PASSWORD
 
 ## License
 
-MIT
+MITNC-1.0
